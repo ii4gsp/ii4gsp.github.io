@@ -18,7 +18,7 @@ title: Minseong Kim
 - **[CVE-2026-49413](https://nvd.nist.gov/vuln/detail/cve-2026-49413)** - FreeBSD LPE via Linuxulator AT_SECURE Logic Bug (CVSS 7.1)
 - **[CVE-2026-104692](https://nvd.nist.gov/vuln/detail/cve-2026-104692)** - LibreOffice Code Execution through Java Method Calls in HSQLDB Databases (CVSS 8.5)
 - **[CVE-2026-104007](https://nvd.nist.gov/vuln/detail/cve-2026-104007)** - LibreOffice Code Execution through the JDBC Driver Path of a Database Document (CVSS 8.5)
-- **[CVE Pending](https://cybersecuritynews.com/iterm2-remote-code-execution-flaw/)** - iTerm2 Arbitrary Command Execution via Kitty Image Protocol APC Response Injection
+- **[CVE Pending](https://github.com/gnachman/iTerm2/commit/a53b1bc084fe062de44b52d03ccf713c7962ac83)** - iTerm2 Arbitrary Command Execution via Kitty Image Protocol APC Response Injection
 
 ### Contribution
 
